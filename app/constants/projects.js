@@ -76,7 +76,7 @@ export const projects = [
                 icon: Users2
             },
         ],
-        images: Array.from({length: 9}, (_, i) => `/images/taskFlow/${i + 1}.PNG`)
+        images: Array.from({length: 9}, (_, i) => `/images/taskflow/${i + 1}.PNG`)
     },
     {
         id: "3",

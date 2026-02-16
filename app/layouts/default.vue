@@ -35,7 +35,7 @@ onMounted(() => {
       })
     },
     {
-      threshold: 0.7 // triggers when 60% visible
+      threshold: 0.6 // triggers when 60% visible
     }
   )
 
